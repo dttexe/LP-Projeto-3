@@ -1,0 +1,255 @@
+Usar as salas pré-definidas (p) ou configurar (c)? 
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 1 - Sala 1 (15 filas, 10 cadeiras, 7.50 €)
+2 - Sala 2 (10 filas, 12 cadeiras, 6.50 €)
+3 - Sala 3 (8 filas, 8 cadeiras, 9.00 €)
+4 - Sala 4 (12 filas, 14 cadeiras, 7.00 €)
+5 - Sala 5 (20 filas, 16 cadeiras, 8.50 €)
+Sala: 1 - 15h00   2 - 18h00   3 - 21h00
+Sessão: 
+         A B C D E F G H I J 
+Fila 01: . . . . . . . . . . 
+Fila 02: . . . . . . . . . . 
+Fila 03: . . . . . . . . . . 
+Fila 04: . . . . . . . . . . 
+Fila 05: . . . . . . . . . . 
+Fila 06: . . . . . . . . . . 
+Fila 07: . . . . . . . . . . 
+Fila 08: . . . . . . . . . . 
+Fila 09: . . . . . . . . . . 
+Fila 10: . . . . . . . . . . 
+Fila 11: . . . . . . . . . . 
+Fila 12: . . . . . . . . . . 
+Fila 13: . . . . . . . . . . 
+Fila 14: . . . . . . . . . . 
+Fila 15: . . . . . . . . . . 
+
+Fila: Primeira cadeira: Quantos lugares? Reserva feita: Sala 1, 15h00, fila 5. Valor a pagar: 30.00 €
+
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 1 - Sala 1 (15 filas, 10 cadeiras, 7.50 €)
+2 - Sala 2 (10 filas, 12 cadeiras, 6.50 €)
+3 - Sala 3 (8 filas, 8 cadeiras, 9.00 €)
+4 - Sala 4 (12 filas, 14 cadeiras, 7.00 €)
+5 - Sala 5 (20 filas, 16 cadeiras, 8.50 €)
+Sala: 1 - 15h00   2 - 18h00   3 - 21h00
+Sessão: 
+         A B C D E F G H I J 
+Fila 01: . . . . . . . . . . 
+Fila 02: . . . . . . . . . . 
+Fila 03: . . . . . . . . . . 
+Fila 04: . . . . . . . . . . 
+Fila 05: . . O O O O . . . . 
+Fila 06: . . . . . . . . . . 
+Fila 07: . . . . . . . . . . 
+Fila 08: . . . . . . . . . . 
+Fila 09: . . . . . . . . . . 
+Fila 10: . . . . . . . . . . 
+Fila 11: . . . . . . . . . . 
+Fila 12: . . . . . . . . . . 
+Fila 13: . . . . . . . . . . 
+Fila 14: . . . . . . . . . . 
+Fila 15: . . . . . . . . . . 
+
+Fila: Primeira cadeira: Quantos lugares? Reserva não feita: há lugares ocupados.
+
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 1 - Sala 1 (15 filas, 10 cadeiras, 7.50 €)
+2 - Sala 2 (10 filas, 12 cadeiras, 6.50 €)
+3 - Sala 3 (8 filas, 8 cadeiras, 9.00 €)
+4 - Sala 4 (12 filas, 14 cadeiras, 7.00 €)
+5 - Sala 5 (20 filas, 16 cadeiras, 8.50 €)
+Sala: 1 - 15h00   2 - 18h00   3 - 21h00
+Sessão: 
+         A B C D E F G H I J 
+Fila 01: . . . . . . . . . . 
+Fila 02: . . . . . . . . . . 
+Fila 03: . . . . . . . . . . 
+Fila 04: . . . . . . . . . . 
+Fila 05: . . . . . . . . . . 
+Fila 06: . . . . . . . . . . 
+Fila 07: . . . . . . . . . . 
+Fila 08: . . . . . . . . . . 
+Fila 09: . . . . . . . . . . 
+Fila 10: . . . . . . . . . . 
+Fila 11: . . . . . . . . . . 
+Fila 12: . . . . . . . . . . 
+Fila 13: . . . . . . . . . . 
+Fila 14: . . . . . . . . . . 
+Fila 15: . . . . . . . . . . 
+
+Fila: Primeira cadeira: Quantos lugares? Reserva feita: Sala 1, 18h00, fila 5. Valor a pagar: 22.50 €
+
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 1 - Sala 1 (15 filas, 10 cadeiras, 7.50 €)
+2 - Sala 2 (10 filas, 12 cadeiras, 6.50 €)
+3 - Sala 3 (8 filas, 8 cadeiras, 9.00 €)
+4 - Sala 4 (12 filas, 14 cadeiras, 7.00 €)
+5 - Sala 5 (20 filas, 16 cadeiras, 8.50 €)
+Sala: 1 - 15h00   2 - 18h00   3 - 21h00
+Sessão: 
+         A B C D E F G H 
+Fila 01: . . . . . . . . 
+Fila 02: . . . . . . . . 
+Fila 03: . . . . . . . . 
+Fila 04: . . . . . . . . 
+Fila 05: . . . . . . . . 
+Fila 06: . . . . . . . . 
+Fila 07: . . . . . . . . 
+Fila 08: . . . . . . . . 
+
+Fila: Primeira cadeira: Quantos lugares? A reserva passa do fim da fila.
+
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 1 - Sala 1 (15 filas, 10 cadeiras, 7.50 €)
+2 - Sala 2 (10 filas, 12 cadeiras, 6.50 €)
+3 - Sala 3 (8 filas, 8 cadeiras, 9.00 €)
+4 - Sala 4 (12 filas, 14 cadeiras, 7.00 €)
+5 - Sala 5 (20 filas, 16 cadeiras, 8.50 €)
+Sala: 1 - 15h00   2 - 18h00   3 - 21h00
+Sessão: 
+         A B C D E F G H 
+Fila 01: . . . . . . . . 
+Fila 02: . . . . . . . . 
+Fila 03: . . . . . . . . 
+Fila 04: . . . . . . . . 
+Fila 05: . . . . . . . . 
+Fila 06: . . . . . . . . 
+Fila 07: . . . . . . . . 
+Fila 08: . . . . . . . . 
+
+Fila: Primeira cadeira: Quantos lugares? Reserva feita: Sala 3, 21h00, fila 1. Valor a pagar: 72.00 €
+
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 1 - Sala 1 (15 filas, 10 cadeiras, 7.50 €)
+2 - Sala 2 (10 filas, 12 cadeiras, 6.50 €)
+3 - Sala 3 (8 filas, 8 cadeiras, 9.00 €)
+4 - Sala 4 (12 filas, 14 cadeiras, 7.00 €)
+5 - Sala 5 (20 filas, 16 cadeiras, 8.50 €)
+Sala: 1 - 15h00   2 - 18h00   3 - 21h00
+Sessão: 
+         A B C D E F G H I J K L M N O P 
+Fila 01: . . . . . . . . . . . . . . . . 
+Fila 02: . . . . . . . . . . . . . . . . 
+Fila 03: . . . . . . . . . . . . . . . . 
+Fila 04: . . . . . . . . . . . . . . . . 
+Fila 05: . . . . . . . . . . . . . . . . 
+Fila 06: . . . . . . . . . . . . . . . . 
+Fila 07: . . . . . . . . . . . . . . . . 
+Fila 08: . . . . . . . . . . . . . . . . 
+Fila 09: . . . . . . . . . . . . . . . . 
+Fila 10: . . . . . . . . . . . . . . . . 
+Fila 11: . . . . . . . . . . . . . . . . 
+Fila 12: . . . . . . . . . . . . . . . . 
+Fila 13: . . . . . . . . . . . . . . . . 
+Fila 14: . . . . . . . . . . . . . . . . 
+Fila 15: . . . . . . . . . . . . . . . . 
+Fila 16: . . . . . . . . . . . . . . . . 
+Fila 17: . . . . . . . . . . . . . . . . 
+Fila 18: . . . . . . . . . . . . . . . . 
+Fila 19: . . . . . . . . . . . . . . . . 
+Fila 20: . . . . . . . . . . . . . . . . 
+
+Fila: Primeira cadeira: Quantos lugares? Reserva feita: Sala 5, 21h00, fila 20. Valor a pagar: 8.50 €
+
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 1 - Sala 1 (15 filas, 10 cadeiras, 7.50 €)
+2 - Sala 2 (10 filas, 12 cadeiras, 6.50 €)
+3 - Sala 3 (8 filas, 8 cadeiras, 9.00 €)
+4 - Sala 4 (12 filas, 14 cadeiras, 7.00 €)
+5 - Sala 5 (20 filas, 16 cadeiras, 8.50 €)
+Sala: 1 - 15h00   2 - 18h00   3 - 21h00
+Sessão: 
+         A B C D E F G H I J K L 
+Fila 01: . . . . . . . . . . . . 
+Fila 02: . . . . . . . . . . . . 
+Fila 03: . . . . . . . . . . . . 
+Fila 04: . . . . . . . . . . . . 
+Fila 05: . . . . . . . . . . . . 
+Fila 06: . . . . . . . . . . . . 
+Fila 07: . . . . . . . . . . . . 
+Fila 08: . . . . . . . . . . . . 
+Fila 09: . . . . . . . . . . . . 
+Fila 10: . . . . . . . . . . . . 
+
+Fila: Primeira cadeira: Quantos lugares? Reserva feita: Sala 2, 15h00, fila 1. Valor a pagar: 78.00 €
+
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 1 - Sala 1 (15 filas, 10 cadeiras, 7.50 €)
+2 - Sala 2 (10 filas, 12 cadeiras, 6.50 €)
+3 - Sala 3 (8 filas, 8 cadeiras, 9.00 €)
+4 - Sala 4 (12 filas, 14 cadeiras, 7.00 €)
+5 - Sala 5 (20 filas, 16 cadeiras, 8.50 €)
+Sala: 
+Sala 1: 150 lugares, bilhete a 7.50 €
+  15h00: 4 ocupados (2.67%), receita 30.00 €
+  18h00: 3 ocupados (2.00%), receita 22.50 €
+  21h00: 0 ocupados (0.00%), receita 0.00 €
+  Total da sala: 52.50 €
+
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 
+Sala 1: 150 lugares, bilhete a 7.50 €
+  15h00: 4 ocupados (2.67%), receita 30.00 €
+  18h00: 3 ocupados (2.00%), receita 22.50 €
+  21h00: 0 ocupados (0.00%), receita 0.00 €
+  Total da sala: 52.50 €
+
+Sala 2: 120 lugares, bilhete a 6.50 €
+  15h00: 12 ocupados (10.00%), receita 78.00 €
+  18h00: 0 ocupados (0.00%), receita 0.00 €
+  21h00: 0 ocupados (0.00%), receita 0.00 €
+  Total da sala: 78.00 €
+
+Sala 3: 64 lugares, bilhete a 9.00 €
+  15h00: 0 ocupados (0.00%), receita 0.00 €
+  18h00: 0 ocupados (0.00%), receita 0.00 €
+  21h00: 8 ocupados (12.50%), receita 72.00 €
+  Total da sala: 72.00 €
+
+Sala 4: 168 lugares, bilhete a 7.00 €
+  15h00: 0 ocupados (0.00%), receita 0.00 €
+  18h00: 0 ocupados (0.00%), receita 0.00 €
+  21h00: 0 ocupados (0.00%), receita 0.00 €
+  Total da sala: 0.00 €
+
+Sala 5: 320 lugares, bilhete a 8.50 €
+  15h00: 0 ocupados (0.00%), receita 0.00 €
+  18h00: 0 ocupados (0.00%), receita 0.00 €
+  21h00: 1 ocupados (0.31%), receita 8.50 €
+  Total da sala: 8.50 €
+
+Total do Centro Comercial: 211.00 €
+
+1 - Reservar lugares
+2 - Ocupação e receita de uma sala
+3 - Ocupação e receita do Centro Comercial
+4 - Sair
+Opção: 
